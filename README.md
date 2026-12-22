@@ -29,18 +29,15 @@ plausible in a demo.
 ## Public speaking
 
 I enjoy giving talks, usually about the gap between AI demos and
-production systems. [Current talks and workshops](https://www.markusnissl.com/talks)
+production systems. See my [current talks and workshops](https://www.markusnissl.com/talks)
+or the [full archive](https://www.markusnissl.com/talks/archive).
 
 - 🎤 **[NgGlühwein, Vienna, 2026](https://www.meetup.com/angular-vienna/events/316693275/)** — AI-Driven Interfaces: Beyond the Chat Box
 - 🎤 **[JS Poland, 2026](https://js-poland.pl/speaker/2026/dr-markus-nissl)** — Plausible Isn't Correct: A Framework for Production-Grade Agents
 - 🎤 **[WeAreDevelopers World Congress, 2026](https://www.wearedevelopers.com/videos/2014-ai-driven-interfaces-designing-the-new-grammar-of-interaction)** — AI-Driven Interfaces: Designing the New Grammar of Interaction
 - 🎤 **Budapest Data+AI Forum, 2026** — AI-Driven Interfaces: Designing the New Grammar of Interaction
 - 🎤 **JS Poland, 2024** — "Hansel and Gretel's AI Journey: Finding a Path Through the Code Forest"
-- 🎤 **ng-India, 2024** — An Insight into Modern Design Systems with Angular
-- 🎤 **Angular Wrocław #36, 2023** — An Insight into Modern Design Systems with Angular
-- 🎤 **[Angular Vienna Meetup, November 2022](https://www.youtube.com/watch?v=2kRUCVEZC_4)** — Different ways of deploying your Angular app
 - 🎤 **[SAINT, 2023](https://www.youtube.com/watch?v=bXOpYKx_0fo)** — AI in Action - Die Verwendung von Knowledge Graphen u. anderen AI-Methoden in Anwendungen
-- 🎤 **WeAreDevelopers World Congress, 2022** — 5 ways to optimize cloud costs
 
 ## Background
 
@@ -57,9 +54,9 @@ that work. I still publish, most recently on
 
 ## 🤝🏻 Talk to me
 
-Happy to trade ideas — knowledge graphs, temporal reasoning, making
-LLMs trustworthy in production, Go service architecture, or what good
-AI engineering practice looks like outside the hype cycle.
+Happy to trade ideas on knowledge graphs, temporal reasoning, making LLMs
+trustworthy in production, or what good AI engineering practice looks like
+outside the hype cycle. For a project, [book an intro call](https://www.markusnissl.com/book).
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nisslmarkus/)
 [![Twitter](https://img.shields.io/badge/twitter-000?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/markusnissl)
