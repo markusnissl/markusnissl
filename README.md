@@ -12,29 +12,35 @@ plausible in a demo.
   traceable reasoning. EU-hosted, EU AI Act-ready, deployable across
   government, finance, pharma, legal, energy, and cybersecurity.
 
-- 🧠 **Founder of [Markus Nissl Consulting](https://www.markusnissl.com/en/)** —
-  AI strategy and system architecture for teams turning AI ambitions
-  into shipped systems. Computer vision, time-series forecasting,
-  production optimization, MLOps. A decade-plus of software engineering
-  across industries.
+- 🧠 **Founder of [Markus Nissl Consulting](https://www.markusnissl.com)** —
+  Vendor-independent AI consulting from Vienna: AI agents in production,
+  enterprise AI and RAG architecture, knowledge graphs, workshops on
+  coding agents, and independent second opinions on AI proposals.
 
 - 📖 **[*Agentic Engineering*](https://leanpub.com/agenticengineering)** —
-  Newly published on Leanpub. A field guide for engineers building
+  My book on Leanpub. A field guide for engineers building
   agentic and LLM-backed systems — focused on the gap between what
   these systems generate and what survives production.
 
+- ✍️ **[Articles](https://www.markusnissl.com/blog) and [labs](https://labs.markusnissl.com)** —
+  Worked examples on agents, knowledge models and AI in the browser,
+  with running code in [markusnisslconsulting/labs](https://github.com/markusnisslconsulting/labs).
+
 ## Public speaking
 
-I enjoy giving talks — usually about the gap between AI demos and
-production systems, occasionally about Angular and design systems.
+I enjoy giving talks, usually about the gap between AI demos and
+production systems. [Current talks and workshops](https://www.markusnissl.com/talks)
 
+- 🎤 **[NgGlühwein, Vienna, 2026](https://www.meetup.com/angular-vienna/events/316693275/)** — AI-Driven Interfaces: Beyond the Chat Box
+- 🎤 **[JS Poland, 2026](https://js-poland.pl/speaker/2026/dr-markus-nissl)** — Plausible Isn't Correct: A Framework for Production-Grade Agents
+- 🎤 **[WeAreDevelopers World Congress, 2026](https://www.wearedevelopers.com/videos/2014-ai-driven-interfaces-designing-the-new-grammar-of-interaction)** — AI-Driven Interfaces: Designing the New Grammar of Interaction
 - 🎤 **Budapest Data+AI Forum, 2026** — AI-Driven Interfaces: Designing the New Grammar of Interaction
 - 🎤 **JS Poland, 2024** — "Hansel and Gretel's AI Journey: Finding a Path Through the Code Forest"
 - 🎤 **ng-India, 2024** — An Insight into Modern Design Systems with Angular
 - 🎤 **Angular Wrocław #36, 2023** — An Insight into Modern Design Systems with Angular
 - 🎤 **[Angular Vienna Meetup, November 2022](https://www.youtube.com/watch?v=2kRUCVEZC_4)** — Different ways of deploying your Angular app
-- 🎤 **[SAINT, 2023]([https://www.youtube.com/watch?v=TMHNhoVQGPk](https://www.youtube.com/watch?v=bXOpYKx_0fo))** — AI in Action - Die Verwendung von Knowledge Graphen u. anderen AI-Methoden in Anwendungen
-- 🎤 **WeAreDevelopers World Congress 2022** - 5 ways to optimize cloud costs
+- 🎤 **[SAINT, 2023](https://www.youtube.com/watch?v=bXOpYKx_0fo)** — AI in Action - Die Verwendung von Knowledge Graphen u. anderen AI-Methoden in Anwendungen
+- 🎤 **WeAreDevelopers World Congress, 2022** — 5 ways to optimize cloud costs
 
 ## Background
 
