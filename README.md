@@ -7,10 +7,10 @@ plausible in a demo.
 ## What I'm doing
 
 - 🧱 **Co-founder & CEO of [datAInsights](https://data-insights.ai)** —
-  We build *provable AI* for regulated decisions. Every answer is
-  grounded in a temporal knowledge graph, with cited sources and
-  traceable reasoning. EU-hosted, EU AI Act-ready, deployable across
-  government, finance, pharma, legal, energy, and cybersecurity.
+  AI for decisions you have to justify. We build [Tyla](https://data-insights.ai/tyla),
+  a reasoning engine that keeps every fact with its source and the period
+  in which it was valid. Our security products and forecasting projects
+  run on it, and teams can license it for their own applications.
 
 - 🧠 **Founder of [Markus Nissl Consulting](https://www.markusnissl.com)** —
   Vendor-independent AI consulting from Vienna: AI agents in production,
