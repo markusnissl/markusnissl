@@ -44,14 +44,14 @@ production systems. [Current talks and workshops](https://www.markusnissl.com/ta
 
 ## Background
 
-PhD from TU Wien (2023), conferred *sub auspiciis Praesidentis* —
-Austria's highest academic honour. Earlier won the *Würdigungspreis*
-for one of Austria's outstanding master's degrees.
+PhD from TU Wien (2023), conferred *sub auspiciis Praesidentis*,
+Austria's highest academic honour, and a *Würdigungspreis* for my
+master's degree.
 
-Doctoral work was on temporal reasoning in knowledge graphs. I still
-publish occasionally — recent topics include the Vadalog temporal
-reasoning system, smart-contract modeling with Datalog-based languages,
-and industrial experience reports on AI-assisted software development.
+My doctoral work was on temporal reasoning in knowledge graphs. I was the
+principal developer of the Temporal Vadalog System, and Tyla continues
+that work. I still publish, most recently on
+[how intrusion detection systems handle time](https://arxiv.org/abs/2610.35151).
 
 📄 [Publications on dblp](https://dblp.org/pid/271/7712.html) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=xVvh-uUAAAAJ)
 
